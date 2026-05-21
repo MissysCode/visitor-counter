@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env/
+
+# Database
+visits.db
+*.sqlite3
+
+# Cache / test
+.mypy_cache/
+.pytest_cache/
+
+# Logs
+*.log
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# Temporary files
+tmp/
